@@ -1,7 +1,6 @@
 # SwiftUIDemo
 
-A SwiftUI sample project showcasing a variety of UI components, state management patterns, and navigation techniques available in SwiftUI.
-
+A SwiftUI sample project showcasing a variety of UI components, state management patterns, and navigation techniques available in SwiftUI with unit tests.
 ## Features
 
 - **Timer** — Live countdown/countup timer built with SwiftUI
@@ -29,12 +28,6 @@ A SwiftUI sample project showcasing a variety of UI components, state management
    open SwiftUIDemo/SwiftUIDemo.xcodeproj
    ```
 3. Select a simulator or connected device and press **Run** (`⌘R`).
-
-## ToDo
-
-- [x] Add unit and UI tests
-- [ ] Add NavigationStack examples (iOS 16+)
-- [ ] Add async/await & Combine integration examples
 
 ## License
 
