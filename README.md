@@ -23,10 +23,7 @@ A SwiftUI sample project showcasing a variety of UI components, state management
 
 ## Getting Started
 
-1. Clone the repository:
-   ```bash
-   git clone https://github.com/your-username/SwiftUIDemo.git
-   ```
+1. Clone this repository:
 2. Open the project in Xcode:
    ```bash
    open SwiftUIDemo/SwiftUIDemo.xcodeproj
