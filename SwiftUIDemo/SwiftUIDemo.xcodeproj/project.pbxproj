@@ -3,7 +3,7 @@
 	archiveVersion = 1;
 	classes = {
 	};
-	objectVersion = 50;
+	objectVersion = 70;
 	objects = {
 
 /* Begin PBXBuildFile section */
@@ -22,8 +22,19 @@
 		BC57660826D2601D00A1EF86 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC57660726D2601D00A1EF86 /* ContentView.swift */; };
 /* End PBXBuildFile section */
 
+/* Begin PBXContainerItemProxy section */
+		BC1B5F4B2FAA66C2004079BC /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BC409E5526CE9A2F00D842B1 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = BC409E5C26CE9A2F00D842B1;
+			remoteInfo = SwiftUIDemo;
+		};
+/* End PBXContainerItemProxy section */
+
 /* Begin PBXFileReference section */
 		498F8E7126D338E60063E891 /* PreferenceExampleView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PreferenceExampleView.swift; sourceTree = "<group>"; };
+		BC1B5F472FAA66C2004079BC /* SwiftUIDemoTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = SwiftUIDemoTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		BC409E5D26CE9A2F00D842B1 /* SwiftUIDemo.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = SwiftUIDemo.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		BC409E6026CE9A2F00D842B1 /* SwiftUIDemoApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SwiftUIDemoApp.swift; sourceTree = "<group>"; };
 		BC409E6226CE9A2F00D842B1 /* DiffExampleView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DiffExampleView.swift; sourceTree = "<group>"; };
@@ -40,7 +51,18 @@
 		BC57660726D2601D00A1EF86 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		BC1B5F482FAA66C2004079BC /* SwiftUIDemoTests */ = {isa = PBXFileSystemSynchronizedRootGroup; explicitFileTypes = {}; explicitFolders = (); path = SwiftUIDemoTests; sourceTree = "<group>"; };
+/* End PBXFileSystemSynchronizedRootGroup section */
+
 /* Begin PBXFrameworksBuildPhase section */
+		BC1B5F442FAA66C2004079BC /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		BC409E5A26CE9A2F00D842B1 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
@@ -55,6 +77,7 @@
 			isa = PBXGroup;
 			children = (
 				BC409E5F26CE9A2F00D842B1 /* SwiftUIDemo */,
+				BC1B5F482FAA66C2004079BC /* SwiftUIDemoTests */,
 				BC409E5E26CE9A2F00D842B1 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -63,6 +86,7 @@
 			isa = PBXGroup;
 			children = (
 				BC409E5D26CE9A2F00D842B1 /* SwiftUIDemo.app */,
+				BC1B5F472FAA66C2004079BC /* SwiftUIDemoTests.xctest */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -115,6 +139,29 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
+		BC1B5F462FAA66C2004079BC /* SwiftUIDemoTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = BC1B5F4F2FAA66C2004079BC /* Build configuration list for PBXNativeTarget "SwiftUIDemoTests" */;
+			buildPhases = (
+				BC1B5F432FAA66C2004079BC /* Sources */,
+				BC1B5F442FAA66C2004079BC /* Frameworks */,
+				BC1B5F452FAA66C2004079BC /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				BC1B5F4C2FAA66C2004079BC /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				BC1B5F482FAA66C2004079BC /* SwiftUIDemoTests */,
+			);
+			name = SwiftUIDemoTests;
+			packageProductDependencies = (
+			);
+			productName = SwiftUIDemoTests;
+			productReference = BC1B5F472FAA66C2004079BC /* SwiftUIDemoTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
 		BC409E5C26CE9A2F00D842B1 /* SwiftUIDemo */ = {
 			isa = PBXNativeTarget;
 			buildConfigurationList = BC409E6C26CE9A3000D842B1 /* Build configuration list for PBXNativeTarget "SwiftUIDemo" */;
@@ -138,9 +185,13 @@
 		BC409E5526CE9A2F00D842B1 /* Project object */ = {
 			isa = PBXProject;
 			attributes = {
-				LastSwiftUpdateCheck = 1250;
+				LastSwiftUpdateCheck = 2620;
 				LastUpgradeCheck = 1250;
 				TargetAttributes = {
+					BC1B5F462FAA66C2004079BC = {
+						CreatedOnToolsVersion = 26.2;
+						TestTargetID = BC409E5C26CE9A2F00D842B1;
+					};
 					BC409E5C26CE9A2F00D842B1 = {
 						CreatedOnToolsVersion = 12.5;
 					};
@@ -160,11 +211,19 @@
 			projectRoot = "";
 			targets = (
 				BC409E5C26CE9A2F00D842B1 /* SwiftUIDemo */,
+				BC1B5F462FAA66C2004079BC /* SwiftUIDemoTests */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
+		BC1B5F452FAA66C2004079BC /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		BC409E5B26CE9A2F00D842B1 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
@@ -176,6 +235,13 @@
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
+		BC1B5F432FAA66C2004079BC /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		BC409E5926CE9A2F00D842B1 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
@@ -197,7 +263,68 @@
 		};
 /* End PBXSourcesBuildPhase section */
 
+/* Begin PBXTargetDependency section */
+		BC1B5F4C2FAA66C2004079BC /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = BC409E5C26CE9A2F00D842B1 /* SwiftUIDemo */;
+			targetProxy = BC1B5F4B2FAA66C2004079BC /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
 /* Begin XCBuildConfiguration section */
+		BC1B5F4D2FAA66C2004079BC /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.demo.SwiftUIDemoTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/SwiftUIDemo.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/SwiftUIDemo";
+			};
+			name = Debug;
+		};
+		BC1B5F4E2FAA66C2004079BC /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.demo.SwiftUIDemoTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/SwiftUIDemo.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/SwiftUIDemo";
+			};
+			name = Release;
+		};
 		BC409E6A26CE9A3000D842B1 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
@@ -359,6 +486,15 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
+		BC1B5F4F2FAA66C2004079BC /* Build configuration list for PBXNativeTarget "SwiftUIDemoTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BC1B5F4D2FAA66C2004079BC /* Debug */,
+				BC1B5F4E2FAA66C2004079BC /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
 		BC409E5826CE9A2F00D842B1 /* Build configuration list for PBXProject "SwiftUIDemo" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
