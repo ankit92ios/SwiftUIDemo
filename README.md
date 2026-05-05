@@ -32,7 +32,7 @@ A SwiftUI sample project showcasing a variety of UI components, state management
 
 ## ToDo
 
-- [ ] Add unit and UI tests
+- [x] Add unit and UI tests
 - [ ] Add NavigationStack examples (iOS 16+)
 - [ ] Add async/await & Combine integration examples
 
