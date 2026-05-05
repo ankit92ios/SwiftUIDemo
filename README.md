@@ -30,17 +30,6 @@ A SwiftUI sample project showcasing a variety of UI components, state management
    ```
 3. Select a simulator or connected device and press **Run** (`⌘R`).
 
-## Project Structure
-
-```
-SwiftUIDemo/
-├── SwiftUIDemo.xcodeproj/   # Xcode project file
-└── SwiftUIDemo/
-    ├── SwiftUIDemoApp.swift  # App entry point
-    ├── ContentView.swift     # Root view
-    └── Info.plist            # App configuration
-```
-
 ## ToDo
 
 - [ ] Add unit and UI tests
